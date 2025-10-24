@@ -1,0 +1,98 @@
+﻿<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+<script src="https://kit.fontawesome.com/a14ae32021.js" crossorigin="anonymous"></script>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+<title>Happy 1 Year, Cutie!</title>
+
+<style type="text/css">
+@font-face {
+	font-family: digit;
+	src: url('digital-7_mono.ttf') format("truetype");
+}
+</style>
+<link href="css/default.css" type="text/css" rel="stylesheet">
+<script type="text/javascript" src="js/jquery.js"></script>
+<script type="text/javascript" src="js/garden.js"></script>
+<script type="text/javascript" src="js/functions.js"></script>
+
+</head>
+
+<body>
+
+<div id="mainDiv">
+	<div id="content">
+		<div id="code">
+			<span class="comments">/**/</span><br />
+			<span class="space"/><span class="comments">Happy 1 Year Adi!</span><br />
+			<span class="space"/><span class="comments">*/</span><br />
+			I  still cannot believe it's been so long, it feels like that day in the train was only yesterday. I'm so happy that we finally hit this milestone, and I cannot wait to spend the rest of my life with you. After one year together, there is absolutely no way you're gonna get rid of me. You're stuck with me for life Adi.
+			<br />
+			<span class="comments">/**/</span><br />
+			I still remember how awkward we were with each other when we first started dating. Looking back at it now, those awkward moments (like sitting next to each other in class and trying to break the ice) actually make me smile. I love that messed-up humor of yours. Whatever joke you say always makes me laugh. Some of the jokes are honestly brilliant (sicko mode better), some are so bad, but every single one manages to put a smile on my face.
+			<br />
+			<span class="comments">/**/</span><br />
+			Adi, I fell in love with you because of all the little things you do. Things like how you always make me feel like I can trust you, the way you spoil me with your love, the way I always feel safe around you, how you always keep me smiling and laughing, are just some of the many things you do. Whenever I'm with you, I always feel like I can truly be myself. I know I can tell you anything, and you'll always listen. I love you Adi, because I know you will always be there for me no matter what, and even through the tough times, I know you're never gonna leave my side. 
+			<br />
+			<span class="comments">/**/</span><br />
+			You have no idea how grateful I am for you. You have made me feel so many things I didn't even know existed. I didn't even know what "love" was before I met you. You always make me feel special, like i'm the #1 girl in the whole world. I have seen love like ours only in movies, I never thought I would actually get to experience it. And I really love the dynamic we have. The way we can just be with each other, even in silence, without getting awkward is something I love. It doesn't even matter where we are, all I need is you Adi, and I'm happy.
+			<br />
+			<span class="comments">/**/</span><br />
+			Adi, You're my cutie, my babu, my one true love, and most importantly, you're my husband. I love you so so so so so much, and I will always love you, no matter what. I promise I'll marry you one day, and you know I never break my promises. muah!
+			<br />
+			<span class="comments">-Your None.</span><br />
+			<br>
+			<span id="heartspan">
+			</span>
+		</div>
+		<div id="loveHeart">
+			<canvas id="garden"></canvas>
+			<div id="words">
+				<div id="messages">
+					AK47 Forever!
+					<div id="elapseClock"></div>
+				</div>
+				<div id="loveu">
+					I love you Cutie!<br/>
+					<div class="signature">- K.</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<script type="text/javascript">
+var offsetX = $("#loveHeart").width() / 2;
+var offsetY = $("#loveHeart").height() / 2 - 55;
+var together = new Date();
+together.setFullYear(2024, 9, 25);
+together.setHours(0);
+together.setMinutes(0);
+together.setSeconds(0);
+together.setMilliseconds(0);
+
+if (!document.createElement('canvas').getContext) {
+	var msg = document.createElement("div");
+	msg.id = "errorMsg";
+	msg.innerHTML = "Your browser doesn't support HTML5!<br/>Recommend use Chrome 14+/IE 9+/Firefox 7+/Safari 4+"; 
+	document.body.appendChild(msg);
+	$("#code").css("display", "none")
+	$("#copyright").css("position", "absolute");
+	$("#copyright").css("bottom", "10px");
+	document.execCommand("stop");
+} else {
+	setTimeout(function () {
+		startHeartAnimation();
+	}, 5000);
+
+	timeElapse(together);
+	setInterval(function () {
+		timeElapse(together);
+	}, 500);
+
+	adjustCodePosition();
+	$("#code").typewriter();
+}
+</script>
+</body>
+</html>
